@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #FBF9F5;
+    --bg-surface: #F2EDE4;
+    --bg-card: #FFFFFF;
+    --border-hairline: #E2DACB;
+    --text-primary: #1C1917;
+    --text-secondary: #575047;
+    --text-muted: #787066;
+    --accent-emerald: #14532D;
+    --accent-bronze: #854D0E;
+  }
+
+  .dark {
+    --bg-canvas: #12110F;
+    --bg-surface: #1B1915;
+    --bg-card: #1F1D18;
+    --border-hairline: #2F2B24;
+    --text-primary: #F5F2EB;
+    --text-secondary: #CFC8BC;
+    --text-muted: #9C9386;
+    --accent-emerald: #22C55E;
+    --accent-bronze: #D97706;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Tajawal', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+}
+
+.font-quran {
+  font-family: 'Amiri', Georgia, serif;
+}
+
+.font-editorial {
+  font-family: 'Amiri', Georgia, serif;
+}
+
+.font-ui {
+  font-family: 'Tajawal', system-ui, sans-serif;
+}
+
+.font-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+/* Custom subtle range slider for audio & compass */
+input[type="range"].editorial-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].editorial-range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: #D6CEBE;
+}
+
+.dark input[type="range"].editorial-range::-webkit-slider-runnable-track {
+  background: #38332B;
+}
+
+input[type="range"].editorial-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #14532D;
+  margin-top: -5px;
+  border: 2px solid #FBF9F5;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dark input[type="range"].editorial-range::-webkit-slider-thumb {
+  background: #22C55E;
+  border-color: #12110F;
+}
+
+input[type="range"].editorial-range::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

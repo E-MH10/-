@@ -1,0 +1,6 @@
+{
+  "name": "الذَكر العربي",
+  "description": "منصة الذَكر العربي تحت رعاية مجموعة EMH — القرآن الكريم كاملاً بصوت القراء العرب، بوصلة القبلة ومواقيت الصلاة، الأحاديث النبوية، وكل الأذكار اليومية.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
